@@ -79,7 +79,7 @@ A concordância de 5/5 registrada neste repositório corresponde à execução d
 - O projeto é demonstrativo e utiliza somente cinco frases.
 - A função `ai_analyze_sentiment()` depende de suporte e permissões no workspace Databricks; a simples importação do notebook não garante sua disponibilidade.
 - Os resultados salvos no arquivo notebook documentam uma execução anterior. Para reproduzi-los, execute novamente as células em um ambiente compatível.
-- Não foram definidos neste repositório testes automatizados independentes nem versões fixas de runtime.
+- A automação deste repositório valida estrutura e sintaxe do notebook, mas não executa testes funcionais Spark/Databricks nem fixa versões de runtime.
 
 #### Verificação técnica do arquivo publicado
 
@@ -90,6 +90,18 @@ O campo padrão `execution_count` aparece como `0` no arquivo `.ipynb`, mas isso
 As capturas também documentam o uso do Genie Code para analisar o notebook e propor a abordagem de classificação automática. Antes da inclusão dessa solução no notebook, há evidência de um teste separado da função `ai_analyze_sentiment()` com três frases, classificadas corretamente em aproximadamente 12 segundos. Na execução final documentada, a classificação automática foi aplicada às cinco frases; a comparação registrou concordância de 5/5 (100%) e a sumarização da IA reproduziu a distribuição 2/1/2. Esse percentual descreve somente os cinco exemplos e não constitui avaliação geral do modelo.
 
 Os gráficos estão armazenados como visualizações nativas do Databricks associadas às saídas do notebook, e não como gráficos reconstruídos por uma célula Python independente. A reprodução dessas visualizações depende do ambiente Databricks. A revisão das capturas comprova o histórico visual e a execução documentada, mas não substitui uma nova execução independente em outro workspace.
+
+### Verificações automatizadas
+
+O GitHub Actions executa uma validação estática do notebook em cada push para `main`, em pull requests direcionados a `main` e sob acionamento manual. O script verifica:
+
+- Se o arquivo é um JSON válido e está no formato Jupyter Notebook 4.
+- Se a estrutura de células é válida e contém células Python.
+- Se o código de cada célula Python pode ser analisado sintaticamente.
+
+Essas verificações não executam PySpark, não acessam um cluster Databricks e não validam a disponibilidade ou o comportamento de `ai_analyze_sentiment()`. A execução funcional continua dependendo de um workspace Databricks compatível.
+
+Arquivos: [workflow do GitHub Actions](.github/workflows/notebook-validation.yml) · [script de validação](.github/scripts/validate_notebook.py).
 
 ### Evidências do projeto
 
@@ -186,7 +198,7 @@ The recorded 5/5 agreement refers to the documented run on this small sample. AI
 - This is a demonstration project based on only five sentences.
 - Availability of `ai_analyze_sentiment()` depends on workspace support and permissions; importing the notebook alone does not guarantee access.
 - Saved notebook outputs document a previous run. Re-run the cells in a compatible environment to reproduce the workflow.
-- This repository does not currently define independent automated tests or pinned runtime versions.
+- Repository automation validates notebook structure and syntax, but does not run functional Spark/Databricks tests or pin runtime versions.
 
 #### Technical inspection of the published file
 
@@ -197,6 +209,18 @@ The standard `execution_count` field is `0` in the `.ipynb` file, but this alone
 The screenshots also document the use of Genie Code to analyze the notebook and propose the automatic-classification approach. Before that solution was added to the notebook, a separate test of `ai_analyze_sentiment()` on three sentences is documented, with all three classified correctly in approximately 12 seconds. In the documented final run, AI classification was applied to all five sentences; the comparison reported 5/5 agreement (100%), and the AI summary reproduced the 2/1/2 distribution. This percentage describes only these five examples and is not a general model evaluation.
 
 The charts are stored as native Databricks visualizations associated with notebook outputs, rather than as charts rebuilt by an independent Python code cell. Reproducing these visualizations depends on the Databricks environment. The screenshot review supports the visual development history and the documented execution, but does not replace a new independent run in another workspace.
+
+### Automated checks
+
+GitHub Actions runs a static notebook validation on every push to `main`, pull requests targeting `main`, and manual workflow dispatch. The script checks:
+
+- Whether the notebook is valid JSON and uses Jupyter Notebook format 4.
+- Whether the cell structure is valid and includes Python code cells.
+- Whether the source of each Python code cell can be parsed syntactically.
+
+These checks do not execute PySpark, access a Databricks cluster, or verify the availability or behavior of `ai_analyze_sentiment()`. Functional execution still requires a compatible Databricks workspace.
+
+Files: [GitHub Actions workflow](.github/workflows/notebook-validation.yml) · [validation script](.github/scripts/validate_notebook.py).
 
 ### Project evidence
 
