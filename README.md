@@ -43,6 +43,39 @@ Distribuição das categorias na amostra:
 
 > **Limitação:** a amostra contém apenas cinco frases. O resultado de 100% representa somente a concordância observada neste conjunto pequeno e não deve ser interpretado como uma medida geral de precisão ou desempenho do modelo.
 
+### Reprodutibilidade
+
+#### Ambiente e pré-requisitos
+
+- Conta e workspace Databricks com acesso ao ambiente Free Edition ou a outro ambiente compatível.
+- Compute Databricks ativo e associado ao notebook.
+- Permissão para executar notebooks e utilizar os recursos de IA disponibilizados no workspace.
+- Acesso à função SQL `ai_analyze_sentiment()` no ambiente selecionado.
+
+O notebook utiliza Python e PySpark disponibilizados pelo próprio ambiente Databricks. Não há instalação adicional de pacotes Python indicada pelo código atual. A versão do runtime e do Spark é gerenciada pelo workspace e pode variar; por isso, este projeto não fixa números de versão que não foram validados.
+
+#### Como reproduzir a execução
+
+1. Baixe o arquivo [`analise_sentencas_ia.ipynb`](analise_sentencas_ia.ipynb) deste repositório.
+2. No workspace Databricks, importe o notebook.
+3. Selecione um compute compatível e associe-o ao notebook.
+4. Confirme que a função `ai_analyze_sentiment()` está disponível para o workspace.
+5. Execute as células de código na ordem apresentada.
+6. Confira as tabelas, a comparação entre rótulos manuais e resultados da IA, o resumo e o gráfico.
+
+#### Dados de entrada e resultados esperados
+
+O conjunto de demonstração contém cinco frases em português, com duas categorias positivas, duas negativas e uma neutra atribuídas manualmente. A execução produz uma classificação automática para cada frase e uma comparação com os rótulos de referência.
+
+A concordância de 5/5 registrada neste repositório corresponde à execução documentada com essa pequena amostra. Resultados da função de IA podem variar conforme a disponibilidade do recurso e as condições do ambiente Databricks. Para uma avaliação estatística, seria necessário utilizar uma base maior, representativa e previamente rotulada.
+
+#### Limitações conhecidas
+
+- O projeto é demonstrativo e utiliza somente cinco frases.
+- A função `ai_analyze_sentiment()` depende de suporte e permissões no workspace Databricks; a simples importação do notebook não garante sua disponibilidade.
+- Os resultados salvos no arquivo notebook documentam uma execução anterior. Para reproduzi-los, execute novamente as células em um ambiente compatível.
+- Não foram definidos neste repositório testes automatizados independentes nem versões fixas de runtime.
+
 ### Evidências do projeto
 
 As capturas abaixo documentam as principais etapas de classificação, comparação, análise e execução final.
@@ -60,13 +93,6 @@ As capturas abaixo documentam as principais etapas de classificação, comparaç
 ### Arquivo do projeto
 
 - [Abrir o notebook no GitHub](analise_sentencas_ia.ipynb)
-
-### Como executar
-
-1. Baixe o arquivo `analise_sentencas_ia.ipynb`.
-2. Importe-o para um workspace Databricks compatível.
-3. Execute as células em ordem.
-4. A disponibilidade de `ai_analyze_sentiment()` depende dos recursos habilitados no ambiente Databricks.
 
 ---
 
@@ -109,6 +135,39 @@ Category distribution in the sample:
 
 > **Limitation:** the dataset contains only five sentences. The 100% figure describes agreement within this small sample only; it should not be interpreted as a general measure of model accuracy or performance.
 
+### Reproducibility
+
+#### Environment and prerequisites
+
+- A Databricks account and workspace with access to Free Edition or another compatible environment.
+- Active Databricks compute attached to the notebook.
+- Permission to run notebooks and use the AI features enabled in the workspace.
+- Access to the `ai_analyze_sentiment()` SQL function in the selected environment.
+
+The notebook uses Python and PySpark provided by Databricks. The current code does not specify additional Python package installations. Runtime and Spark versions are managed by the workspace and may vary; this repository does not claim unverified version numbers.
+
+#### Run the notebook
+
+1. Download [`analise_sentencas_ia.ipynb`](analise_sentencas_ia.ipynb) from this repository.
+2. Import the notebook into your Databricks workspace.
+3. Select compatible compute and attach it to the notebook.
+4. Confirm that `ai_analyze_sentiment()` is available in your workspace.
+5. Run the code cells in order.
+6. Review the tables, manual-versus-AI comparison, summary, and chart.
+
+#### Input data and expected results
+
+The demonstration dataset contains five Portuguese sentences with two manually labeled as positive, two as negative, and one as neutral. The notebook generates an AI sentiment label for each sentence and compares it with the manual reference.
+
+The recorded 5/5 agreement refers to the documented run on this small sample. AI function results may vary depending on feature availability and Databricks environment conditions. A statistically meaningful evaluation would require a larger, representative, manually labeled dataset.
+
+#### Known limitations
+
+- This is a demonstration project based on only five sentences.
+- Availability of `ai_analyze_sentiment()` depends on workspace support and permissions; importing the notebook alone does not guarantee access.
+- Saved notebook outputs document a previous run. Re-run the cells in a compatible environment to reproduce the workflow.
+- This repository does not currently define independent automated tests or pinned runtime versions.
+
 ### Project evidence
 
 The six screenshots documenting the main workflow are displayed in the Portuguese section above. [Open the evidence folder on GitHub](evidencias-analise-sentimentos/).
@@ -116,10 +175,3 @@ The six screenshots documenting the main workflow are displayed in the Portugues
 ### Project file
 
 - [Open the notebook on GitHub](analise_sentencas_ia.ipynb)
-
-### How to run
-
-1. Download `analise_sentencas_ia.ipynb`.
-2. Import it into a compatible Databricks workspace.
-3. Run the cells in order.
-4. Availability of `ai_analyze_sentiment()` depends on the features enabled in the Databricks environment.
