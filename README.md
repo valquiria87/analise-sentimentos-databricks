@@ -76,6 +76,10 @@ A concordância de 5/5 registrada neste repositório corresponde à execução d
 - Os resultados salvos no arquivo notebook documentam uma execução anterior. Para reproduzi-los, execute novamente as células em um ambiente compatível.
 - Não foram definidos neste repositório testes automatizados independentes nem versões fixas de runtime.
 
+#### Verificação técnica do arquivo publicado
+
+Foi realizada uma inspeção estática do notebook exportado. O arquivo contém cinco células de código e uma célula Markdown; as saídas armazenadas não apresentam registros de erro e os dados salvos correspondem às cinco frases descritas. A numeração interna das etapas não é contínua (a etapa 1 é seguida pela etapa 4). O gráfico aparece como visualização nativa salva no formato do Databricks, sem uma célula de código dedicada para reconstruí-lo automaticamente. Esta inspeção não equivale a uma nova execução do notebook em um workspace Databricks.
+
 ### Evidências do projeto
 
 As capturas abaixo documentam as principais etapas de classificação, comparação, análise e execução final.
@@ -167,6 +171,10 @@ The recorded 5/5 agreement refers to the documented run on this small sample. AI
 - Availability of `ai_analyze_sentiment()` depends on workspace support and permissions; importing the notebook alone does not guarantee access.
 - Saved notebook outputs document a previous run. Re-run the cells in a compatible environment to reproduce the workflow.
 - This repository does not currently define independent automated tests or pinned runtime versions.
+
+#### Technical inspection of the published file
+
+A static inspection of the exported notebook was performed. The file contains five code cells and one Markdown cell; the stored outputs contain no error records and the saved data matches the five documented sentences. The internal step numbering is not continuous (step 1 is followed by step 4). The chart is stored as a native Databricks visualization, with no dedicated code cell to rebuild it automatically. This inspection does not constitute a fresh notebook execution in a Databricks workspace.
 
 ### Project evidence
 
