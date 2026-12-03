@@ -6,6 +6,11 @@
 
 ## Português
 
+### Licença
+
+Este projeto está disponível sob a licença [MIT](LICENSE). Você pode usar, copiar, modificar e distribuir o código, inclusive para fins comerciais, desde que mantenha o aviso de direitos autorais e o texto da licença. A licença não substitui os termos aplicáveis aos serviços e recursos de terceiros utilizados, como o Databricks.
+
+
 ### Sobre o projeto
 
 Projeto desenvolvido no **Databricks Free Edition** para explorar a análise de sentimentos de frases em português com PySpark e inteligência artificial.
@@ -107,6 +112,11 @@ As capturas abaixo documentam as principais etapas de classificação, comparaç
 ---
 
 ## English
+
+### License
+
+This project is released under the [MIT License](LICENSE). You may use, copy, modify, and distribute the code, including for commercial purposes, provided that the copyright notice and license text are retained. This license does not replace the terms applicable to third-party services and features used by the project, such as Databricks.
+
 
 ### About the project
 
