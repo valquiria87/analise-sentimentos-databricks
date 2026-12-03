@@ -43,6 +43,20 @@ Distribuição das categorias na amostra:
 
 > **Limitação:** a amostra contém apenas cinco frases. O resultado de 100% representa somente a concordância observada neste conjunto pequeno e não deve ser interpretado como uma medida geral de precisão ou desempenho do modelo.
 
+### Evidências do projeto
+
+As capturas abaixo documentam as principais etapas de classificação, comparação, análise e execução final.
+
+| Classificação automática | Comparação entre classificações |
+|---|---|
+| ![Etapa 05 — Classificação automática](evidencias-analise-sentimentos/etapa-05-classificacao-automatica.png) | ![Etapa 06 — Comparação IA](evidencias-analise-sentimentos/etapa-06-comparacao-ia.png) |
+| **Resumo dos resultados** | **Gráfico de classificação** |
+| ![Etapa 07 — Resumo IA](evidencias-analise-sentimentos/etapa-07-resumo-ia.png) | ![Etapa 08 — Gráfico de classificação IA](evidencias-analise-sentimentos/etapa-08-grafico-classificacao-ia.png) |
+| **Documentação do projeto** | **Execução final** |
+| ![Etapa 09 — Documentação](evidencias-analise-sentimentos/etapa-09-documentacao-projeto.png) | ![Etapa 10 — Execução final sem erros](evidencias-analise-sentimentos/etapa-10-execucao-final-sem-erros.png) |
+
+[Ver todas as evidências na pasta do GitHub](evidencias-analise-sentimentos/)
+
 ### Arquivo do projeto
 
 - [Abrir o notebook no GitHub](analise_sentencas_ia.ipynb)
@@ -94,6 +108,10 @@ Category distribution in the sample:
 | Positive | 2 |
 
 > **Limitation:** the dataset contains only five sentences. The 100% figure describes agreement within this small sample only; it should not be interpreted as a general measure of model accuracy or performance.
+
+### Project evidence
+
+The six screenshots documenting the main workflow are displayed in the Portuguese section above. [Open the evidence folder on GitHub](evidencias-analise-sentimentos/).
 
 ### Project file
 
