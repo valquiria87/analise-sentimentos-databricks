@@ -1,10 +1,68 @@
 # Análise de Sentimentos em Português | Portuguese Sentiment Analysis
 
-[🇧🇷 Português](#português) · [🇺🇸 English](#english)
+<p align="center">
+  <img src="https://github.com/valquiria87/analise-sentimentos-databricks/actions/workflows/notebook-validation.yml/badge.svg" alt="Notebook validation">
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License">
+  <img src="https://img.shields.io/badge/platform-Databricks-orange.svg" alt="Databricks">
+</p>
+
+[🇧🇷 Português](#português) · [🇺🇸 English](#english) · [Notebook](analise_sentencas_ia.ipynb) · [Evidências](evidencias-analise-sentimentos/) · [Licença](LICENSE)
 
 ---
 
 ## Português
+
+### Visão geral
+
+Projeto demonstrativo de **análise de sentimentos em português** com Databricks, PySpark e a função de IA `ai_analyze_sentiment()`. O notebook compara rótulos manuais com classificações geradas por IA, resume os resultados e apresenta visualizações.
+
+**Resultado documentado:** concordância de 5/5 (100%) em uma amostra de cinco frases. Esse número descreve apenas a amostra e não representa uma métrica geral de precisão do modelo.
+
+### O que este projeto demonstra
+
+- Preparação e agregação de dados com PySpark.
+- Uso de função nativa de IA no Databricks.
+- Comparação entre classificação de referência e classificação automatizada.
+- Documentação de execução e evidências visuais.
+- Validação estática do notebook com GitHub Actions.
+
+### Navegação rápida
+
+| Recurso | Descrição |
+|---|---|
+| [Notebook](analise_sentencas_ia.ipynb) | Código e saídas documentadas |
+| [Evidências](evidencias-analise-sentimentos/) | Capturas das etapas e execução |
+| [Validação automatizada](.github/workflows/notebook-validation.yml) | Workflow de CI |
+| [Licença](LICENSE) | Termos de uso MIT |
+
+---
+
+## English
+
+### Overview
+
+A demonstration project for **Portuguese-language sentiment analysis** using Databricks, PySpark, and the `ai_analyze_sentiment()` AI function. The notebook compares manual labels with AI-generated classifications, summarizes the results, and presents visualizations.
+
+**Documented result:** 5/5 agreement (100%) on a five-sentence sample. This figure describes the sample only and is not a general model-accuracy metric.
+
+### What this project demonstrates
+
+- Data preparation and aggregation with PySpark.
+- Use of a native Databricks AI function.
+- Comparison between reference labels and automated classifications.
+- Execution documentation and visual evidence.
+- Static notebook validation with GitHub Actions.
+
+### Quick links
+
+| Resource | Description |
+|---|---|
+| [Notebook](analise_sentencas_ia.ipynb) | Code and documented outputs |
+| [Evidence](evidencias-analise-sentimentos/) | Screenshots of project stages and execution |
+| [Automated validation](.github/workflows/notebook-validation.yml) | CI workflow |
+| [License](LICENSE) | MIT terms |
+
+---
 
 ### Licença
 
